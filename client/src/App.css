@@ -1,0 +1,110 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif; /* Modernized font stack */
+  background-color: #fff;
+}
+
+/* 🔥 HERO (REFINED SMALL CAROUSEL) */
+.hero {
+  width: 90%;
+  max-width: 900px;
+  height: 150px;   /* 👈 CHANGE THIS TO CONTROL SIZE */
+  margin: 20px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* VERY IMPORTANT */
+.hero .swiper {
+  height: 100%;
+}
+
+.hero .swiper-slide {
+  height: 100%;
+}
+
+/* THIS FIXES YOUR BIG IMAGE ISSUE */
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* SECTION */
+.section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+.section h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* 🔥 CATEGORY */
+.categories {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* Ensures it looks good on mobile */
+}
+
+.card {
+  flex: 1;
+  min-width: 150px; /* Prevents cards from getting too squished */
+  height: 100px;
+  background: #1a1a1a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background: #444;
+  transform: translateY(-5px); /* Lift effect instead of just scaling */
+}
+
+/* 🔥 PRODUCTS */
+.products {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  flex: 1;
+  min-width: 200px;
+  background: #fff;
+  border: 1px solid #eee; /* Light border for definition */
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-card p {
+  padding: 15px;
+  margin: 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
